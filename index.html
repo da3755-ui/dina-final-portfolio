@@ -3,42 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Dina Al Daghma</title>
 </head>
 <body>
   <header>
-    <h1>DINA <span> AL DAGHMA</span></h1> <!--used span to seperate first from last name for css-->
+
+        <video class="background-video" autoplay muted loop playsinline>
+        <source src="assets/dina-website.mp4" type="video/mp4">
+    </video>
+    <h1>DINA <br><span> AL DAGHMA</span></br></h1> <!--used span to seperate first from last name for css-->
+    <p class="header-label">FILMMAKING · CREATIVE MEDIA · STORYTELLING</p>
     <nav>
         <a href="#about">ABOUT</a>
         <a href="#films">FILMS</a>
         <a href="#comic">COMIC</a>
-        <a href="sound">SOUND</a>
+        <a href="#sound">SOUND</a>
     </nav> <!--used nav to group together the navigation bars-->
   </header> 
   
   <main>
-    <section id="home">
-        <h2>WELCOME</h2>
-    </section>
+<section id="about">
 
-    <section id="about">
-        <h2>ABOUT</h2>
-    </section>
+    <h2>ABOUT</h2>
 
-    <section id="films">
-        <h2>FILMS</h2>
-    </section>
+    <div class="about-content">
 
-    <section id="comic">
-        <h2>COMIC</h2>
-    </section>
+        <p>
+            Hi, I'm Dina. I'm a filmmaker and creative media student
+            interested in storytelling, film, and interactive media.
+            This portfolio showcases some of my work and experiments.
+        </p>
 
-    <section id="sound">
-        <h2>SOUND</h2>
-    </section>
+    </div>
+
+</section>
+
+
+<section id="films">
+    <h2>FILMS</h2>
+
+    <div class="film-collage">
+
+        <a href="https://da3755-ui.github.io/dina-project-one/" class="film-image trapped">
+            <img src="assets/trapped_1.1.2.jpg" alt="Trapped">
+        </a>
+
+        <div class="film-image">
+            <img src="assets/dp2_1.2.1.jpg" alt="Film still 2">
+        </div>
+
+        <div class="film-image">
+            <img src="assets/coraline_1.3.1.jpg" alt="Film still 3">
+        </div>
+
+        <a href="https://da3755-ui.github.io/assignment10b-comms-lab/" class="film-image vending">
+            <img src="assets/vending2_1.1.1.jpg" alt="Vending Machine">
+        </a>
+
+        <div class="film-image">
+            <img src="assets/bathroom_1.4.1.jpg" alt="Film still 5">
+        </div>
+
+    </div>
+</section>
+
+
+ 
+<section id="comic">
+    <h2>COMIC</h2>
+
+    <div class="project-layout">
+        <div class="comic-area">
+            <a href="https://irmafirma.github.io/Project2_CommsLab/">
+                <img src="assets/comic-cover.jpg" alt="Comic project cover">
+            </a>
+        </div>
+
+        <p class="project-description">
+            A branching comic inspired by Arab coffee traditions and the
+            idea of generosity. A man sets out to marry a witch, but his
+            fate depends on whether he helps an owl along the way.
+            If he helps, the owl saves him. If he refuses out of greed,
+            the witch drowns him in coffee. The story plays on the
+            tradition of shaking one's coffee cup to signal that
+            they have had enough.
+        </p>
+    </div>
+</section>
+
+
+
+<section id="sound">
+    <h2>SOUND</h2>
+
+    <div class="project-layout">
+        <div class="sound-container">
+            <a href="https://megandelvillar.github.io/audio-murder-mystery/">
+                <img src="assets/sound-cover.jpg" alt="Sound game project cover">
+            </a>
+        </div>
+
+        <p class="project-description">
+            An interactive murder mystery game where players listen
+            to a collection of investigation audio files to uncover
+            the identity of a killer. By examining the recordings
+            and piecing together the evidence, players must solve
+            the case themselves.
+        </p>
+    </div>
+</section>
+
   </main>
 
-  <script src="script.js"></script>
+  <button id="music-toggle">PLAY MUSIC</button>
+
+<audio id="background-music" loop>
+    <source src="assets/Dark Tension Rising Music (Download and Royalty FREE) - MATTIA CUPELLI.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
 </body>
 </html>
